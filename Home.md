@@ -1,8 +1,8 @@
 Seja bem vindo a Wiki da Pethome
 
-TG1 
+[TG1 - Definição de Demanda ](https://github.com/Gaazedo/GL_GROUP/wiki/TG1---Definição-de-demanda-de-desenvolvimento)
 
-TG2 
+[TG2 - Levantamento de Requisito](https://github.com/Gaazedo/GL_GROUP/wiki/TG2---Levantamento-de-Requisitos)
 
 
 
