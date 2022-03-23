@@ -10,4 +10,4 @@
 |  REQ0008            |  Tela de Chat com veterinário | RF |Depende da RQ1,RQ2,RQ5|Baixo|Alto|Médio|
 |  REQ0009            |  Tela de Chat com Petshop | RF |Depende da RQ1,RQ2,RQ5|Baixo|Alto|Médio|
 |  REQ00010           |  Tela de Gerenciamento de pedido pelo colaborador | RF |Depende da RQ1, RQ2, RQ5, RQ7|Alto|Alto|Médio|
-|  REQ00011           |  Identidade visual do Software | RNF |Não tem dependências| Alto |Médio | Baixo |
+|  REQ00011           |  Identidade visual do Software | RNF |Não tem dependências| Baixo |Médio | Baixo |
